@@ -102,7 +102,7 @@ Status labels:
 - UNVERIFIED: exact endpoints, approval eligibility, scopes, rate limits, and permissible prospect-discovery uses until the source lane reviews the official documents in detail.
 - UNVERIFIED: current eBay, Instagram, and Whatnot access because the single fallback search did not return their official documents.
 
-## 2026-08-16 17:32 EDT
+## 2026-08-16 17:06 EDT
 
 ### Business documents
 
@@ -133,7 +133,7 @@ Status labels:
 - UNVERIFIED: final tax classification, Florida/local registrations, insurance limits, Stripe account-specific configuration, and contract language until CPA, broker, platform-account, and licensed-counsel review.
 - RESULT: no entity filing, account creation, payment setup, or other external action occurred.
 
-## 2026-08-16 17:38 EDT
+## 2026-08-16 17:08 EDT
 
 ### Claude mid-run status
 
@@ -149,7 +149,7 @@ Status labels:
 - BLOCKER: sources has no executable tests and no `PLATFORM_ACCESS_MATRIX`; it cannot be accepted or integrated yet.
 - DECISION: allow one final exact-session continuation limited to fixtures, tests, access matrix, and offline verification. No feature expansion or additional research.
 
-## 2026-08-16 17:45 EDT
+## 2026-08-16 17:13 EDT
 
 ### Human review of report and delivery lane
 
@@ -163,7 +163,7 @@ Status labels:
 - DECISION: the FAQ widget is deterministic and uses fixed approved answers. It is not marketed as an AI agent. Free-form LLM customer service remains a client-specific custom build requiring data, security, and escalation design.
 - ASSUMPTION: a framework-free static module is the lowest-maintenance reusable default before a client selects a commerce platform. This assumption must be tested against real client demand.
 
-## 2026-08-16 17:50 EDT
+## 2026-08-16 17:18 EDT
 
 ### Claude completion-loop correction
 
@@ -181,7 +181,7 @@ Status labels:
 - DECISION: integration must add each report gap's bounded impact categories and explicit limitation from the human-approved Markdown.
 - DECISION: independent verification must inspect code, run all tests, exercise refusal paths, scan for secrets, and leave production platform/API access, live PostgreSQL, browser rendering, hosting, and real-prospect accuracy UNVERIFIED unless actually tested.
 
-## 2026-08-16 17:58 EDT
+## 2026-08-16 17:26 EDT
 
 ### Sources and delivery review
 
@@ -200,7 +200,7 @@ Status labels:
 - RESULT: converted all six volume templates, two high-intent templates, and day 3/day 8 follow-ups into `business/outreach-templates.json` with required variables and evidence gates.
 - DECISION: `send_enabled` remains false. The system may generate a review queue only.
 
-## 2026-08-16 18:05 EDT
+## 2026-08-16 17:31 EDT
 
 ### Verification findings
 
@@ -243,3 +243,13 @@ Status labels:
 - RESULT: delivery lane checkpoint commit is `05a5e68` on `claude/delivery`.
 - VERIFIED BOUNDARY: the module is a static owned catalog plus deterministic approved-answer FAQ widget with human handoff. It has no checkout, payments, inventory sync, accounts, order mutation, network, or LLM dependency.
 - UNVERIFIED: production hosting, browser/device rendering, live email endpoint, legal/accessibility conformance, real client content, indexing, traffic, conversion, or revenue impact.
+
+## 2026-08-16 17:38:46 EDT
+
+### Timestamp correction and integration dispatch
+
+- CORRECTION: section headers previously written as 17:32, 17:38, 17:45, 17:50, 17:58, and 18:05 EDT used estimated elapsed time and were ahead of the live host clock. They were corrected to the process-backed chronology: 17:06, 17:08, 17:13, 17:18, 17:26, and 17:31 EDT. Decision content was unchanged.
+- RESULT: created integration branch/worktree `claude/integration` at main commit `45f6c39` and Kanban card `t_c9d822a3`.
+- RESULT: integration dispatch includes core `3a002c8`, sources `5c3fdad`, reports `d7d75a5`, and delivery `05a5e68`.
+- DECISION: integration uses Claude Code with a 50-turn cap, offline file/shell tools only, and no web, credential, message, deployment, or live platform access.
+- STATUS: integration is running. Final acceptance still requires the full merged test suite, end-to-end fixture smoke flow, refusal flow, secret scan, and clean repository state.
