@@ -1,0 +1,15 @@
+{
+  "handle_or_shop_url": "https://instagram.com/examplebrand",
+  "display_name": "Example Brand",
+  "source_external_id": "ig-1029384756",
+  "observed_at": "2026-08-12T10:00:00Z",
+  "category": "beauty",
+  "profile": {
+    "bio_text": "Sustainable soy candles. Local pickup in Denver, CO. Link in bio.",
+    "links": ["https://linktr.ee/examplebrand", "https://examplecandleco.com"]
+  },
+  "counts": {
+    "follower_count": 15400,
+    "engagement_rate": 0.032
+  }
+}

@@ -1,0 +1,23 @@
+[
+  {
+    "handle_or_shop_url": "https://www.etsy.com/shop/ManualOne",
+    "display_name": "Manual One",
+    "observed_at": "2026-08-13T00:00:00Z",
+    "collection_method": "manual_observation",
+    "category": "woodworking",
+    "profile": {
+      "bio_text": "Custom cutting boards. Storefront at 45 Oak Lane."
+    },
+    "counts": {
+      "sales_count": 60
+    }
+  },
+  {
+    "handle_or_shop_url": "https://www.etsy.com/shop/ManualTwo",
+    "observed_at": "2026-08-13T00:05:00Z",
+    "collection_method": "manual_observation",
+    "counts": {
+      "review_count": {"value": 9, "verification_status": "partial"}
+    }
+  }
+]

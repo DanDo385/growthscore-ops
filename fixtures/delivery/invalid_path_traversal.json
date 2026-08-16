@@ -1,0 +1,134 @@
+{
+  "schema_version": "1.0",
+  "site": {
+    "name": "Maple Ridge Woodshop",
+    "legal_name": "Maple Ridge Woodshop LLC",
+    "description": "Handmade cutting boards and small furniture, built to order in Vermont.",
+    "canonical_url": "https://www.mapleridgewoodshop.example",
+    "logo_url": "https://www.mapleridgewoodshop.example/logo.png",
+    "image_url": "https://www.mapleridgewoodshop.example/social-card.png",
+    "theme": {
+      "primary_color": "#3b2412",
+      "accent_color": "#c98a3a",
+      "font_family": "Georgia, 'Times New Roman', serif"
+    },
+    "contact_path": "/about"
+  },
+  "platform_links": [
+    {
+      "platform": "Etsy",
+      "url": "https://www.etsy.com/shop/mapleridgewoodshop"
+    },
+    {
+      "platform": "Instagram",
+      "url": "https://www.instagram.com/mapleridgewoodshop"
+    }
+  ],
+  "products": [
+    {
+      "id": "../../etc/passwd",
+      "name": "Walnut end-grain cutting board",
+      "description": "End-grain black walnut cutting board, food-safe mineral oil finish, 16 by 12 inches.",
+      "image_url": "https://www.mapleridgewoodshop.example/images/walnut-board.jpg",
+      "price_display": "$145.00",
+      "availability_display": "In stock",
+      "purchase_url": "https://www.etsy.com/listing/1234567890/walnut-end-grain-cutting-board",
+      "attributes": {
+        "material": "Black walnut",
+        "care": "Hand wash, monthly mineral oil"
+      }
+    },
+    {
+      "id": "maple-stool",
+      "name": "Maple step stool",
+      "description": "Solid maple two-step stool, mortise and tenon joinery, natural finish.",
+      "image_url": "https://www.mapleridgewoodshop.example/images/maple-stool.jpg",
+      "price_display": "$210.00",
+      "availability_display": "Made to order",
+      "purchase_url": "https://www.mapleridgewoodshop.example/shop/maple-step-stool",
+      "attributes": {
+        "material": "Solid maple"
+      }
+    }
+  ],
+  "collections": [
+    {
+      "id": "furniture",
+      "name": "Small furniture",
+      "product_ids": [
+        "maple-stool"
+      ]
+    }
+  ],
+  "policies": {
+    "shipping": "Ships within 5 business days via USPS Priority Mail inside the continental United States.",
+    "returns": "Returns accepted within 14 days for unused, unengraved items.",
+    "privacy_url": "https://www.mapleridgewoodshop.example/privacy",
+    "terms_url": "https://www.mapleridgewoodshop.example/terms"
+  },
+  "email_capture": {
+    "enabled": true,
+    "endpoint_url": "https://forms.mapleridgewoodshop.example/signup",
+    "consent_text": "Send me occasional emails about new pieces and restocks.",
+    "privacy_url": "https://www.mapleridgewoodshop.example/privacy",
+    "success_text": "Thanks, you're on the list.",
+    "error_text": "Something went wrong. Please try again or email us directly."
+  },
+  "local_presence": {
+    "enabled": true,
+    "verified_evidence_reference": "Google Business Profile listing reviewed by owner on 2026-07-30, screenshot on file.",
+    "address": "118 Ridge Road, Montpelier, VT",
+    "service_area": null,
+    "hours": "Workshop visits by appointment, Tuesday through Saturday."
+  },
+  "faq": [
+    {
+      "id": "shipping-time",
+      "question": "How long does shipping take?",
+      "aliases": [
+        "shipping",
+        "how fast do you ship",
+        "delivery time"
+      ],
+      "answer": "Most in-stock items ship within 5 business days via USPS Priority Mail inside the continental United States.",
+      "source_reference": "policies.shipping",
+      "review_date": "2026-07-30",
+      "escalate": false
+    },
+    {
+      "id": "return-policy",
+      "question": "What is your return policy?",
+      "aliases": [
+        "returns",
+        "can I return an item",
+        "refund"
+      ],
+      "answer": "Returns are accepted within 14 days for unused, unengraved items. Contact us to start a return.",
+      "source_reference": "policies.returns",
+      "review_date": "2026-07-30",
+      "escalate": false
+    },
+    {
+      "id": "custom-orders",
+      "question": "Do you take custom orders?",
+      "aliases": [
+        "custom",
+        "commission",
+        "made to order request"
+      ],
+      "answer": "Yes. Message us with dimensions and wood preference and we will reply with a quote and lead time.",
+      "source_reference": "owner-approved 2026-07-30",
+      "review_date": "2026-07-30",
+      "escalate": true
+    }
+  ],
+  "human_handoff": {
+    "label": "Email the shop",
+    "url": "mailto:hello@mapleridgewoodshop.example",
+    "hours_text": "Replies within 2 business days"
+  },
+  "analytics": {
+    "enabled": false,
+    "note": "No analytics network integration is included in this lane. Add via client-owned analytics account in a later module."
+  }
+}

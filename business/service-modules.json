@@ -1,0 +1,143 @@
+{
+  "_comment": "DRAFT starter service module registry. Local scaffolding only -- no storefront, chatbot, ad account, or deployment is created by this file or by loading it.",
+  "modules": [
+    {
+      "code": "WEBSITE_BUILD",
+      "version": "0.1.0",
+      "supported_configuration": {
+        "template": ["storefront_basic", "storefront_plus", "portfolio_basic"],
+        "page_count": ["1-5", "6-10"],
+        "cms": ["static", "headless_cms"]
+      },
+      "required_configuration_keys": ["template"],
+      "prerequisites": ["client-owned domain or domain purchase authorization", "brand assets (logo, product photos)"],
+      "deliverables": ["templated multi-page site", "mobile-responsive layout", "basic on-page SEO scaffolding"],
+      "exclusions": ["custom application development", "e-commerce checkout integration beyond template defaults", "multi-language localization"],
+      "operator_hours_min": 4,
+      "operator_hours_max": 10,
+      "verification_checklist": [
+        "site builds and renders on staging without errors",
+        "mobile responsive check at 3 breakpoints",
+        "no placeholder/lorem-ipsum copy remains",
+        "domain and SSL configured"
+      ],
+      "maintenance_obligations": ["template security/dependency updates on a quarterly cadence"]
+    },
+    {
+      "code": "SEO_IMPLEMENTATION",
+      "version": "0.1.0",
+      "supported_configuration": {
+        "scope": ["title_meta_only", "title_meta_structured_data"],
+        "page_count": ["1-5", "6-10"]
+      },
+      "required_configuration_keys": ["scope"],
+      "prerequisites": ["WEBSITE_BUILD completed or existing owned website"],
+      "deliverables": ["page-specific titles and meta descriptions", "descriptive product/service copy review", "Product structured data on sampled pages when in scope"],
+      "exclusions": ["keyword research", "link building", "paid search management", "ranking or traffic guarantees"],
+      "operator_hours_min": 2,
+      "operator_hours_max": 6,
+      "verification_checklist": [
+        "sampled pages have unique, non-empty titles",
+        "sampled pages have unique, non-empty meta descriptions",
+        "structured data validates against schema.org Product where applicable"
+      ],
+      "maintenance_obligations": ["re-check sampled pages after major content changes"]
+    },
+    {
+      "code": "GBP_SETUP",
+      "version": "0.1.0",
+      "supported_configuration": {
+        "profile_state": ["new_profile", "claim_existing"]
+      },
+      "required_configuration_keys": ["profile_state"],
+      "prerequisites": ["verified local or physical business signal", "client access to Google account"],
+      "deliverables": ["configured Google Business Profile with category, hours, and photos", "verification request submitted"],
+      "exclusions": ["review generation or management", "ad spend on Google", "guaranteed local-pack ranking"],
+      "operator_hours_min": 1,
+      "operator_hours_max": 3,
+      "verification_checklist": [
+        "profile category matches verified business type",
+        "hours and contact info match verified source",
+        "verification request status recorded"
+      ],
+      "maintenance_obligations": ["quarterly profile accuracy check"]
+    },
+    {
+      "code": "SOCIAL_CONTENT_WORKFLOW",
+      "version": "0.1.0",
+      "supported_configuration": {
+        "cadence": ["weekly", "biweekly"],
+        "platforms": ["instagram_only", "instagram_tiktok"]
+      },
+      "required_configuration_keys": ["cadence", "platforms"],
+      "prerequisites": ["client-approved brand voice/style guide", "content asset source (photos/video)"],
+      "deliverables": ["content calendar template", "post drafting workflow", "scheduling handoff to client for approval"],
+      "exclusions": ["paid social boosting", "influencer outreach", "automated posting without client approval"],
+      "operator_hours_min": 2,
+      "operator_hours_max": 5,
+      "verification_checklist": [
+        "content calendar covers the configured cadence",
+        "each draft has a human-approval step recorded before publishing"
+      ],
+      "maintenance_obligations": ["monthly content calendar refresh"]
+    },
+    {
+      "code": "AD_ACCOUNT_SETUP",
+      "version": "0.1.0",
+      "supported_configuration": {
+        "platform": ["google_ads", "meta_ads"],
+        "campaign_type": ["search_basic", "shopping_basic"]
+      },
+      "required_configuration_keys": ["platform", "campaign_type"],
+      "prerequisites": ["client-owned ad account and billing", "conversion tracking baseline in place"],
+      "deliverables": ["account structure template", "campaign naming and tracking conventions", "initial campaign draft for client review"],
+      "exclusions": ["ad spend management or budget guarantee", "creative production beyond provided assets", "connecting or funding the account"],
+      "operator_hours_min": 3,
+      "operator_hours_max": 8,
+      "verification_checklist": [
+        "conversion tracking verified before launch draft",
+        "campaign draft reviewed and approved by client before any spend"
+      ],
+      "maintenance_obligations": ["monthly campaign structure review"]
+    },
+    {
+      "code": "CHATBOT_AGENT_DEPLOYMENT",
+      "version": "0.1.0",
+      "supported_configuration": {
+        "scope": ["faq_only", "faq_plus_lead_capture"],
+        "channel": ["website_widget"]
+      },
+      "required_configuration_keys": ["scope", "channel"],
+      "prerequisites": ["approved FAQ/response content", "client sign-off on scope boundaries", "hosting/deployment approval"],
+      "deliverables": ["scoped conversation flow design", "approved response content mapping", "deployment runbook for client-approved environment"],
+      "exclusions": ["autonomous outreach or messaging", "unsupervised claim generation", "any live deployment performed by this repository"],
+      "operator_hours_min": 4,
+      "operator_hours_max": 10,
+      "verification_checklist": [
+        "all bot responses map to approved content, no free-form LLM generation of claims",
+        "escalation-to-human path defined and tested",
+        "client explicit deployment approval recorded before go-live"
+      ],
+      "maintenance_obligations": ["quarterly content mapping review", "incident review process for any escalation failures"]
+    },
+    {
+      "code": "ONGOING_REPORTING",
+      "version": "0.1.0",
+      "supported_configuration": {
+        "cadence": ["monthly", "quarterly"],
+        "metric_count": ["3"]
+      },
+      "required_configuration_keys": ["cadence"],
+      "prerequisites": ["client metrics template completed (exactly 3 metrics, see metrics.py)"],
+      "deliverables": ["recurring metrics report using the configured client metrics template", "verification-status annotation per metric"],
+      "exclusions": ["metrics beyond the configured three", "causal attribution of metric changes to specific work performed"],
+      "operator_hours_min": 1,
+      "operator_hours_max": 3,
+      "verification_checklist": [
+        "exactly three metrics configured with source, formula, period, owner, verification_status",
+        "each period's report cites the verification status of its inputs"
+      ],
+      "maintenance_obligations": ["metric definitions reviewed at each renewal"]
+    }
+  ]
+}

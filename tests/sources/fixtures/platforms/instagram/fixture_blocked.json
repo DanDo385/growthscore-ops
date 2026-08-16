@@ -1,0 +1,15 @@
+{
+  "handle_or_shop_url": "https://instagram.com/privateaccount",
+  "observed_at": "2026-08-12T10:00:00Z",
+  "category": "fashion",
+  "profile": {},
+  "counts": {},
+  "blockers": [
+    {
+      "code": "AUTHORIZED_SOURCE_UNAVAILABLE",
+      "message": "Instagram Graph API is scoped to Business/Creator accounts connected through Meta App Review, not arbitrary third-party account lookup.",
+      "recommended_alternative": "Use manual_import mode or confirm access against https://developers.facebook.com/docs/instagram-platform",
+      "doc_url": "https://developers.facebook.com/docs/instagram-platform"
+    }
+  ]
+}

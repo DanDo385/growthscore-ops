@@ -1,0 +1,24 @@
+{
+  "_comment": "Deliberately fails the publication gate on multiple, independent conditions for refusal testing: unverified website status, evidence coverage below 0.70, a gap with no evidence, and an unknown criterion presented as a verified absence (same field_name in both gaps and unknowns).",
+  "prospect_id": "prospect-0002",
+  "scan_id": "scan-0002",
+  "display_name": "Unverified Shop",
+  "source_platform": "whatnot",
+  "growth_score": 30,
+  "score_version": "gs-0.1.0",
+  "scan_timestamp": "2026-08-10T15:05:00Z",
+  "evidence_coverage": 0.55,
+  "publication_eligible": true,
+  "website_status": "unknown",
+  "gaps": [
+    {
+      "code": "NO_OWNED_WEBSITE",
+      "observed_fact": "No owned domain was found linked from the storefront profile.",
+      "evidence": []
+    }
+  ],
+  "unknowns": [
+    {"field_name": "owned_website", "note": "The owned-website lookup could not be verified."}
+  ],
+  "blockers": []
+}

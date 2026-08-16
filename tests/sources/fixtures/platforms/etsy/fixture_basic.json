@@ -1,0 +1,17 @@
+{
+  "handle_or_shop_url": "https://www.etsy.com/shop/ExampleCeramics",
+  "display_name": "Example Ceramics",
+  "source_external_id": "etsy-shop-12345",
+  "observed_at": "2026-08-10T12:00:00Z",
+  "source_url": "https://www.etsy.com/shop/ExampleCeramics",
+  "category": "home_decor",
+  "profile": {
+    "bio_text": "Handmade stoneware mugs and bowls. Local pickup available in Austin, TX. Visit our studio at the Sat farmers market.",
+    "links": ["https://exampleceramics.com", "https://instagram.com/exampleceramics"]
+  },
+  "counts": {
+    "sales_count": 482,
+    "review_count": 120,
+    "follower_count": null
+  }
+}

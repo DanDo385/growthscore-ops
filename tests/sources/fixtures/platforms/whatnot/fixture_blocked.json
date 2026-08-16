@@ -1,0 +1,15 @@
+{
+  "handle_or_shop_url": "https://www.whatnot.com/user/lockedseller",
+  "observed_at": "2026-08-11T09:00:00Z",
+  "category": "toys",
+  "profile": {},
+  "counts": {},
+  "blockers": [
+    {
+      "code": "AUTHORIZED_SOURCE_UNAVAILABLE",
+      "message": "Whatnot Seller API is a Developer Preview not currently accepting new applicants; no authorized read path confirmed for third-party seller counts.",
+      "recommended_alternative": "Use manual_import mode or confirm access against https://developers.whatnot.com/docs",
+      "doc_url": "https://developers.whatnot.com/docs"
+    }
+  ]
+}

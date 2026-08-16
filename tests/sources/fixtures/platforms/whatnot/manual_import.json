@@ -1,0 +1,14 @@
+[
+  {
+    "handle_or_shop_url": "https://www.whatnot.com/user/ManualStreamer",
+    "observed_at": "2026-08-13T01:00:00Z",
+    "collection_method": "manual_observation",
+    "category": "collectibles",
+    "profile": {
+      "bio_text": "Live comic book breaks every Friday."
+    },
+    "counts": {
+      "follower_count": 1200
+    }
+  }
+]

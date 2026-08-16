@@ -1,0 +1,18 @@
+{
+  "_comment": "Example client scope request exercising all three scope-fit outcomes against business/service-modules.json.",
+  "client_id": "example-client-0001",
+  "scope": [
+    {
+      "module_code": "SEO_IMPLEMENTATION",
+      "configuration": {"scope": "title_meta_only", "page_count": "1-5"}
+    },
+    {
+      "module_code": "WEBSITE_BUILD",
+      "configuration": {}
+    },
+    {
+      "module_code": "CHATBOT_AGENT_DEPLOYMENT",
+      "configuration": {"scope": "full_autonomous_sales", "channel": "sms"}
+    }
+  ]
+}
