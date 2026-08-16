@@ -162,3 +162,21 @@ Status labels:
 - DECISION: the default static site links purchase actions to verified existing marketplace URLs. It does not implement checkout, payments, inventory sync, accounts, or order mutation.
 - DECISION: the FAQ widget is deterministic and uses fixed approved answers. It is not marketed as an AI agent. Free-form LLM customer service remains a client-specific custom build requiring data, security, and escalation design.
 - ASSUMPTION: a framework-free static module is the lowest-maintenance reusable default before a client selects a commerce platform. This assumption must be tested against real client demand.
+
+## 2026-08-16 17:50 EDT
+
+### Claude completion-loop correction
+
+- RESULT: the core exact-session continuation reached its 25-turn cap while adding tests. Core now has implementation, migration/config files, and five test files, but no executed test, lint, or CLI-smoke evidence.
+- RESULT: the sources exact-session continuation reached its 14-turn cap while adding fixtures. Sources now has 24 production modules and 12 fixtures, but still lacks executable tests, TikTok fixtures, README, and the platform access matrix.
+- ROOT CAUSE: the long-lived Claude sessions continued writing artifacts one by one and reached turn caps before entering the execution/verification phase.
+- DECISION: do not resume those sessions again. Start fresh test-first Claude sessions in the same worktrees after confirming the prior writer exited.
+- DECISION: fresh finishers must execute existing tests first, consolidate missing coverage rather than create many small files, edit production code only for demonstrated failures, and return exact execution evidence.
+
+### Integration acceptance
+
+- DECISION: the final repository will use one root Python project containing core, source, report, and delivery packages rather than four incompatible root package definitions.
+- DECISION: integration must implement and test explicit source-to-core and core-to-report contracts. Separate packages with no exercised data path do not satisfy the business mechanism.
+- DECISION: the final offline smoke flow must move one fixture prospect through source ingestion, evidence-backed score publication, queueing, outreach prefill, report rendering, CRM follow-ups, analytics, and delivery-module build.
+- DECISION: integration must add each report gap's bounded impact categories and explicit limitation from the human-approved Markdown.
+- DECISION: independent verification must inspect code, run all tests, exercise refusal paths, scan for secrets, and leave production platform/API access, live PostgreSQL, browser rendering, hosting, and real-prospect accuracy UNVERIFIED unless actually tested.
