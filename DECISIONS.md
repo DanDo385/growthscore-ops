@@ -141,3 +141,24 @@ Status labels:
 - RESULT: sources lane reached its 32-turn cap after creating `src/`. Structured result reported `claude-sonnet-5` as the main model, `claude-haiku-4-5-20251001` for research subwork, no permission denials, and a total reported cost of approximately $2.37. The work was incomplete at the package/test boundary.
 - RESULT: reports lane reached its 28-turn cap after creating `business/`, `fixtures/`, `pyproject.toml`, `scripts/`, `src/`, and `tests/`. Structured result reported `claude-sonnet-5`, no permission denials, and a total reported cost of approximately $2.06. Final verification had not completed.
 - DECISION: resume the exact sources and reports sessions with narrow offline-only completion prompts. Do not discard written files or start replacement workers.
+- RESULT: report continuation completed successfully using `claude-sonnet-5`, 11 turns, no permission denials, and approximately $1.07 additional reported cost.
+- VERIFIED BY CLAUDE: 72 standard-library `unittest` tests passed with zero failures and zero errors; a valid fixture rendered deterministic HTML and JSON; the invalid fixture was refused with no output.
+- RESULT: report lane checkpoint commit is `d7d75a5` on branch `claude/reports`.
+- UNVERIFIED: browser/print rendering and human approval of the draft JSON language pack and module economics.
+- RESULT: sources continuation reached a second turn cap after completing 24 production Python modules and beginning fixture creation. It reported `claude-sonnet-5`, no permission denials, and approximately $2.67 additional cost.
+- BLOCKER: sources has no executable tests and no `PLATFORM_ACCESS_MATRIX`; it cannot be accepted or integrated yet.
+- DECISION: allow one final exact-session continuation limited to fixtures, tests, access matrix, and offline verification. No feature expansion or additional research.
+
+## 2026-08-16 17:45 EDT
+
+### Human review of report and delivery lane
+
+- VERIFIED: the draft renderer language avoids dollar impact, ranking guarantees, causation, and generic competitor claims.
+- BLOCKER: the JSON language pack does not yet carry the approved Markdown's separate `what a fix could affect` and `limit` text for each gap. Passing renderer tests does not satisfy the requested one-page report content.
+- DECISION: integration must extend the language schema and renderer to include bounded impact categories and explicit limits from `business/report-language.md`.
+- UNVERIFIED: service module hour ranges in `business/service-modules.json`. They are planning hypotheses, not historical delivery data or client quotes.
+- BLOCKER: the report lane produced a service-module registry, not deployable website or chatbot artifacts.
+- DECISION: dispatch a separate Claude delivery lane for a config-driven static catalog site plus an approved-answer FAQ widget with human handoff.
+- DECISION: the default static site links purchase actions to verified existing marketplace URLs. It does not implement checkout, payments, inventory sync, accounts, or order mutation.
+- DECISION: the FAQ widget is deterministic and uses fixed approved answers. It is not marketed as an AI agent. Free-form LLM customer service remains a client-specific custom build requiring data, security, and escalation design.
+- ASSUMPTION: a framework-free static module is the lowest-maintenance reusable default before a client selects a commerce platform. This assumption must be tested against real client demand.
