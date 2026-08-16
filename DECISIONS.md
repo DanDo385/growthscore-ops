@@ -263,3 +263,13 @@ Status labels:
 - ROOT CAUSE: long-lived sessions repeatedly consumed turns creating files individually and reached caps before verification, requiring focused completion sessions.
 - DECISION: no additional parallel build workers will be launched. The active integration worker is the only remaining coding worker.
 - REUSABLE LESSON: future multi-lane Claude builds should require each lane to run a minimal executable slice before broad artifact expansion, use fewer consolidated files, and reserve a separate verification budget from the start.
+
+## 2026-08-16 17:52:26 EDT
+
+### Integration cap and final bounded finisher
+
+- RESULT: the first integration worker reached its 50-turn cap after merging all four codebases, reorganizing tests, and beginning report-language reconciliation. It did not run the merged suite.
+- RESULT: integration worker cost was $8.988067, bringing the known Claude API lower bound to $35.076467 before preflight costs.
+- VERIFIED GAP: source-to-core mapping, report snapshot construction, approved outreach rendering, literal `--once`, end-to-end smoke, secret scan, and merged test execution were still absent at cap.
+- DECISION: launch one final fresh integration finisher with subagents, WebSearch, and WebFetch disabled. It must execute first, implement only the listed missing contracts and demonstrated fixes, and return full verification evidence.
+- STOP RULE: if the final finisher does not complete, do not start another coding loop; report the remaining blocker honestly.
