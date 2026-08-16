@@ -77,3 +77,67 @@ Status labels:
 ### External-action boundary
 
 - DECISION: no prospect contact, follow-up, purchase, filing, payment, account creation, public posting, or deployment is authorized in this build session.
+
+## 2026-08-16 17:05 EDT
+
+### Dispatch status
+
+- VERIFIED: Git repository initialized on `main` with a valid baseline commit before worktree creation.
+- VERIFIED: Obsidian `INBOX/growthscore-ops/DECISIONS.md` points to this canonical running log.
+- VERIFIED: dedicated Kanban board `growthscore-ops` created.
+- VERIFIED: isolated branches/worktrees created for `claude/core`, `claude/sources`, and `claude/reports`.
+- VERIFIED: Kanban cards are `t_4417b181` (core), `t_41a51702` (sources), and `t_08961a78` (reports).
+- RESULT: one-turn Claude Code preflight returned `CLAUDE_CODE_OK` in all three exact worktrees.
+- RESULT: the first probe syntax failed before model execution because an empty `--tools` argument consumed the prompt. The corrected documented print-mode shape passed. No implementation work occurred during the failed probes.
+- DECISION: dispatch bounds are 35 turns for core, 32 for sources, and 28 for reports. Permission mode is `acceptEdits`; tool access is scoped by lane.
+- DECISION: the sources lane may use Claude WebSearch/WebFetch only for current official platform documentation. Other implementation tests remain offline.
+- UNVERIFIED: the actual Claude model selected by the CLI until each structured result reports model usage.
+
+### Platform research result
+
+- RESULT: the Tavily MCP fallback returned official Etsy Open API v3 reference material and TikTok developer material.
+- VERIFIED: current Etsy official material describes an Open API and distinguishes own-shop seller access from broader personal/commercial app access.
+- VERIFIED: the Etsy reference states use is subject to Etsy API Developer Terms of Use.
+- VERIFIED: TikTok's official developer site lists research access to public data and TikTok Shop integrations as distinct developer solutions.
+- UNVERIFIED: exact endpoints, approval eligibility, scopes, rate limits, and permissible prospect-discovery uses until the source lane reviews the official documents in detail.
+- UNVERIFIED: current eBay, Instagram, and Whatnot access because the single fallback search did not return their official documents.
+
+## 2026-08-16 17:32 EDT
+
+### Business documents
+
+- RESULT: wrote six volume-lane initial templates, two high-intent variants, and day 3/day 8 follow-ups in `business/outreach.md`.
+- VERIFIED: automated prose audit counted every outreach message below 60 words. Counts for the six volume messages are 31, 34, 29, 28, 28, and 27 words.
+- VERIFIED: the business-document audit found no em dashes.
+- DECISION: outreach templates are suppressed unless all required variables have current verified evidence and the score passes the publication gate.
+- RESULT: wrote bounded one-page report language for every canonical gap in `business/report-language.md`.
+- DECISION: impact language is limited to mechanisms and categories such as channel resilience, machine interpretation, local discovery, list growth, and service workload. No public scan receives a dollar estimate.
+- RESULT: wrote `business/offer-pricing.md` with recommended launch bands labeled UNVERIFIED as market benchmarks.
+- DECISION: proposed Growth pricing uses a base retainer plus 3% to 7% of attributable incremental net revenue. Gross-sales rev share was rejected because it can reward unprofitable volume.
+- RESULT: wrote counsel-review drafts for the service agreement and rev-share addendum.
+- RESULT: wrote onboarding/intake, delivery architecture, scope-fit gate, three-metric client report, and operating review loop.
+- DECISION: the full service menu is available, while every signed scope remains module- and capacity-bounded. Unlimited content, support, revisions, and custom integrations are excluded.
+- DECISION: requested work outside the module registry must enter `CUSTOM_BUILD_REVIEW` before sale.
+
+### My-side operations research
+
+- RESULT: wrote `research/billing-llc-contract-checklist.md` using seven official sources with a mechanical citation ledger and attached verbatim evidence.
+- VERIFIED: strict citation and evidence verification passed. All seven cited sources have evidence quotes. Coverage is 13% because most sentences are operator recommendations rather than outside factual claims.
+- DECISION: use Stripe Invoicing for one-time invoices and Stripe Billing for recurring retainers. Do not build custom billing.
+- VERIFIED: Stripe's current cited support page lists 0.4%/0.5% paid-invoice fees by one-time invoice tier and a 0.7% starting recurring Billing fee, excluding payment processing.
+- VERIFIED: Florida currently lists a $125 total new LLC filing fee, a $138.75 annual report fee, and a $538.75 annual report amount after May 1.
+- VERIFIED: Florida's 2026 page states a $400 late fee applies after May 1 and the annual report is due by the third Friday in September to avoid administrative dissolution.
+- VERIFIED: IRS states an EIN is free and directs an LLC/corporation to form with the state before applying.
+- VERIFIED: current FinCEN material applies the March 2025 interim-rule exemptions and says it will not enforce BOI penalties against U.S. citizens, domestic reporting companies, or their beneficial owners. Older domestic-LLC filing checklists are stale.
+- DECISION: no custom visual revenue/time dashboard now. Use the core database and CLI for two monthly closes, then build a UI only if a named recurring user and decision require one.
+- UNVERIFIED: final tax classification, Florida/local registrations, insurance limits, Stripe account-specific configuration, and contract language until CPA, broker, platform-account, and licensed-counsel review.
+- RESULT: no entity filing, account creation, payment setup, or other external action occurred.
+
+## 2026-08-16 17:38 EDT
+
+### Claude mid-run status
+
+- RESULT: core lane remained active after approximately ten minutes and had created `.python-version`, `pyproject.toml`, and `src/`.
+- RESULT: sources lane reached its 32-turn cap after creating `src/`. Structured result reported `claude-sonnet-5` as the main model, `claude-haiku-4-5-20251001` for research subwork, no permission denials, and a total reported cost of approximately $2.37. The work was incomplete at the package/test boundary.
+- RESULT: reports lane reached its 28-turn cap after creating `business/`, `fixtures/`, `pyproject.toml`, `scripts/`, `src/`, and `tests/`. Structured result reported `claude-sonnet-5`, no permission denials, and a total reported cost of approximately $2.06. Final verification had not completed.
+- DECISION: resume the exact sources and reports sessions with narrow offline-only completion prompts. Do not discard written files or start replacement workers.

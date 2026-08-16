@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://support.stripe.com/questions/stripe-invoicing-pricing",
+      "title": "Stripe Invoicing pricing",
+      "accessed": "2026-08-16",
+      "quotes": [
+        {
+          "text": "Stripe Billing provides flexible recurring billing logic. Fees start at 0.7% of recurring transactions, which include any recurring invoices.",
+          "added": "2026-08-16"
+        },
+        {
+          "text": "Stripe Invoicing offers two pricing tiers: Invoicing Starter at 0.4% per paid invoice for businesses with simpler invoicing needs and Invoicing Plus at 0.5% per paid invoice for businesses with more advanced invoicing requirements.",
+          "added": "2026-08-16"
+        },
+        {
+          "text": "Stripe payment processing starts at 2.9% + $0.30 for card payments and has lower fees for non-card payment methods.",
+          "added": "2026-08-16"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "url": "https://dos.fl.gov/sunbiz/forms/fees/llc-fees",
+      "title": "Florida LLC fees",
+      "accessed": "2026-08-16",
+      "quotes": [
+        {
+          "text": "Total Fee For New Florida/Foreign LLC$ 125.00",
+          "added": "2026-08-16"
+        },
+        {
+          "text": "Annual Report (& Supplemental Fee)$ 138.75",
+          "added": "2026-08-16"
+        },
+        {
+          "text": "Annual Report (Received after May 1)$ 538.75",
+          "added": "2026-08-16"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "url": "https://www.fincen.gov/boi",
+      "title": "FinCEN Beneficial Ownership Information Reporting",
+      "accessed": "2026-08-16",
+      "quotes": [
+        {
+          "text": "FinCEN is applying all exemptions and deadline extensions in the interim final rule as of March 21, 2025, and will further not enforce any beneficial ownership reporting penalties or fines against U.S. citizens or domestic reporting companies or their beneficial owners.",
+          "added": "2026-08-16"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "url": "https://www.irs.gov/businesses/small-businesses-self-employed/employer-id-numbers",
+      "title": "IRS Employer identification number",
+      "accessed": "2026-08-16",
+      "quotes": [
+        {
+          "text": "You can get an EIN for free directly from the IRS in minutes. Apply online.",
+          "added": "2026-08-16"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "url": "https://www.irs.gov/businesses/small-businesses-self-employed/apply-for-an-employer-identification-number-ein-online",
+      "title": "IRS Get an employer identification number",
+      "accessed": "2026-08-16",
+      "quotes": [
+        {
+          "text": "You can apply for only 1 EIN per responsible party per day.",
+          "added": "2026-08-16"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "url": "https://dos.fl.gov/sunbiz/manage-business/efile/annual-report",
+      "title": "Florida File Annual Report",
+      "accessed": "2026-08-16",
+      "quotes": [
+        {
+          "text": "Annual reports are due by the third Friday in September to avoid administrative dissolution.",
+          "added": "2026-08-16"
+        },
+        {
+          "text": "Any profit corporation, limited liability company, limited partnership or limited liability limited partnership annual report filing will have until 11:59 PM EST on Friday May 1, 2026, before a $400 late fee is assessed.",
+          "added": "2026-08-16"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "url": "https://www.sba.gov/business-guide/launch-your-business/get-business-insurance",
+      "title": "SBA Get business insurance",
+      "accessed": "2026-08-16",
+      "quotes": [
+        {
+          "text": "A limited liability company (LLC) or a corporation status can protect your personal property from lawsuits. However, that protection has limits.",
+          "added": "2026-08-16"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+Stripe Billing provides flexible recurring billing logic. Fees start at 0.7% of recurring transactions, which include any recurring invoices.
+
+Stripe Invoicing offers two pricing tiers: Invoicing Starter at 0.4% per paid invoice for businesses with simpler invoicing needs and Invoicing Plus at 0.5% per paid invoice for businesses with more advanced invoicing requirements. These fees apply only to one-time invoices and do not include payment processing or recurring billing fees.
+
+Does Stripe Invoicing pricing include Payments pricing? No. Stripe payment processing starts at 2.9% + $0.30 for card payments and has lower fees for non-card payment methods.
