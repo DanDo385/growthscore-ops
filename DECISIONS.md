@@ -253,3 +253,13 @@ Status labels:
 - RESULT: integration dispatch includes core `3a002c8`, sources `5c3fdad`, reports `d7d75a5`, and delivery `05a5e68`.
 - DECISION: integration uses Claude Code with a 50-turn cap, offline file/shell tools only, and no web, credential, message, deployment, or live platform access.
 - STATUS: integration is running. Final acceptance still requires the full merged test suite, end-to-end fixture smoke flow, refusal flow, secret scan, and clean repository state.
+
+## 2026-08-16 17:41:35 EDT
+
+### Claude execution cost and process correction
+
+- RESULT: structured Claude process results report a pre-integration API cost lower bound of $26.088400: core $8.745041, sources $9.667389, reports $3.129788, and delivery $4.546182.
+- UNVERIFIED: exact total because one-turn preflight costs are not included and the local Claude transcript format does not retain top-level result-cost records.
+- ROOT CAUSE: long-lived sessions repeatedly consumed turns creating files individually and reached caps before verification, requiring focused completion sessions.
+- DECISION: no additional parallel build workers will be launched. The active integration worker is the only remaining coding worker.
+- REUSABLE LESSON: future multi-lane Claude builds should require each lane to run a minimal executable slice before broad artifact expansion, use fewer consolidated files, and reserve a separate verification budget from the start.
