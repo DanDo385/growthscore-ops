@@ -1,0 +1,15 @@
+{
+  "handle_or_shop_url": "https://www.tiktok.com/@lockedcreator",
+  "observed_at": "2026-08-12T11:00:00Z",
+  "category": "fashion",
+  "profile": {},
+  "counts": {},
+  "blockers": [
+    {
+      "code": "AUTHORIZED_SOURCE_UNAVAILABLE",
+      "message": "TikTok for Developers Display API is documented as letting a user access their own authorized account data, not arbitrary third-party account lookup.",
+      "recommended_alternative": "Use manual_import mode or confirm access against https://developers.tiktok.com/",
+      "doc_url": "https://developers.tiktok.com/"
+    }
+  ]
+}

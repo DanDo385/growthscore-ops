@@ -1,0 +1,17 @@
+{
+  "handle_or_shop_url": "https://www.etsy.com/shop/PrivateShop",
+  "observed_at": "2026-08-10T12:00:00Z",
+  "category": "jewelry",
+  "profile": {
+    "bio_text": "Custom engagement rings."
+  },
+  "counts": {},
+  "blockers": [
+    {
+      "code": "AUTHORIZED_SOURCE_UNAVAILABLE",
+      "message": "Shop sales/review counts are not visible on the public shop page for this fixture scenario.",
+      "recommended_alternative": "Request a manual observation or confirm an authorized API scope against https://developers.etsy.com/documentation/",
+      "doc_url": "https://developers.etsy.com/documentation/"
+    }
+  ]
+}

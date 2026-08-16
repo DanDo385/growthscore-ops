@@ -1,0 +1,41 @@
+{
+  "prospect_id": "prospect-0001",
+  "scan_id": "scan-0001",
+  "display_name": "Example Shop",
+  "source_platform": "etsy",
+  "growth_score": 41,
+  "score_version": "gs-0.1.0",
+  "scan_timestamp": "2026-08-10T14:32:00Z",
+  "evidence_coverage": 0.82,
+  "publication_eligible": true,
+  "website_status": "verified_true",
+  "gaps": [
+    {
+      "code": "NO_EMAIL_CAPTURE",
+      "observed_fact": "No signup form was found on the sampled homepage or footer.",
+      "evidence": [
+        {"evidence_id": "ev-1001", "url": "https://example-shop.test/"}
+      ]
+    },
+    {
+      "code": "SEO_META_DESCRIPTION_GAP",
+      "observed_fact": "The sampled product page had no meta description.",
+      "evidence": [
+        {"evidence_id": "ev-1002", "url": "https://example-shop.test/products/sample-item"}
+      ]
+    },
+    {
+      "code": "GBP_MISSING_WHEN_RELEVANT",
+      "observed_fact": "A public fairs/markets signal was verified, but no Google Business Profile was found under the verified business name.",
+      "evidence": [
+        {"evidence_id": "ev-1003", "url": null}
+      ]
+    }
+  ],
+  "unknowns": [
+    {"field_name": "responsiveness_status", "note": "No official response-time indicator was available for this platform."}
+  ],
+  "blockers": [
+    {"code": "AUTHORIZED_SOURCE_UNAVAILABLE", "detail": "Automated responsiveness testing is prohibited; no authorized manual test was recorded for this scan."}
+  ]
+}

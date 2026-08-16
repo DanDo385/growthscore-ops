@@ -1,0 +1,15 @@
+{
+  "handle_or_shop_url": "https://www.ebay.com/usr/newseller01",
+  "observed_at": "2026-08-09T08:00:00Z",
+  "category": "electronics",
+  "profile": {},
+  "counts": {},
+  "blockers": [
+    {
+      "code": "AUTHORIZED_SOURCE_UNAVAILABLE",
+      "message": "No confirmed public endpoint for seller feedback/sales counts without account authorization in this repository's research.",
+      "recommended_alternative": "Use manual_import mode or confirm access against https://developer.ebay.com/",
+      "doc_url": "https://developer.ebay.com/"
+    }
+  ]
+}

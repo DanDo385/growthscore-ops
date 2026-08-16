@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+out/
+/generated/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# uv
+.python-version.local
+uv-cache/
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+growthscore_ops.db
+
+# Test / tooling caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+htmlcov/
+.coverage
+.coverage.*
+
+# Generated reports / delivery sites / smoke-flow artifacts
+out/reports/
+out/sites/
+smoke-out/
+smoke-artifacts/
+
+# Env / secrets / local configuration
+.env
+.env.*
+!.env.example
+*.local.json
+local_config*.json
+*.pem
+*.key
+credentials.json
+
+# Logs
+*.log
+
+# Editor / OS
+.DS_Store
+.vscode/
+.idea/

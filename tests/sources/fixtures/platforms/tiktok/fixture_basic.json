@@ -1,0 +1,15 @@
+{
+  "handle_or_shop_url": "https://www.tiktok.com/@examplecrafts",
+  "display_name": "Example Crafts",
+  "source_external_id": "tiktok-7000000000000000001",
+  "observed_at": "2026-08-12T11:00:00Z",
+  "category": "home_decor",
+  "profile": {
+    "bio_text": "Handmade macrame wall art. Studio open by appointment in Portland, OR.",
+    "links": ["https://linktr.ee/examplecrafts", "https://examplecraftsco.com"]
+  },
+  "counts": {
+    "follower_count": 22800,
+    "engagement_rate": 0.058
+  }
+}

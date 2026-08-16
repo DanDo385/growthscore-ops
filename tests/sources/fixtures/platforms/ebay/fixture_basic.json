@@ -1,0 +1,15 @@
+{
+  "handle_or_shop_url": "https://www.ebay.com/usr/examplevintage",
+  "display_name": "Example Vintage",
+  "source_external_id": "ebay-usr-election-9",
+  "observed_at": "2026-08-09T08:00:00Z",
+  "category": "collectibles",
+  "profile": {
+    "bio_text": "Vintage watch dealer. By appointment only at our downtown studio.",
+    "links": ["https://examplevintagewatches.com"]
+  },
+  "counts": {
+    "feedback_score": 5200,
+    "sales_count": {"value": 1200, "verification_status": "partial"}
+  }
+}
