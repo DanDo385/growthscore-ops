@@ -199,3 +199,47 @@ Status labels:
 - DECISION: this approved JSON is the customer-facing source of truth for integration. Claude may adapt loading mechanics but may not replace its substantive wording with generated impact claims.
 - RESULT: converted all six volume templates, two high-intent templates, and day 3/day 8 follow-ups into `business/outreach-templates.json` with required variables and evidence gates.
 - DECISION: `send_enabled` remains false. The system may generate a review queue only.
+
+## 2026-08-16 18:05 EDT
+
+### Verification findings
+
+- VERIFIED BY CLAUDE: the sources suite initially compiled and passed 63 offline tests in 0.025 seconds with no network calls.
+- RESULT: Ruff found 70 issues; its safe auto-fix reported 74 fixes across the subsequent state and left five `UP042` StrEnum findings.
+- DEFECT: lint cleanup removed an implicit `Blocker` re-export from `footprint.models`, exposing an invalid `analyzer.py` import. The post-lint suite then failed during import.
+- DECISION: correct `Blocker` to import from its defining contract module, make an explicit StrEnum/ignore decision, rerun compile/lint/all tests, and accept no self-report without the green rerun.
+- RESULT: the fresh delivery finisher spent its turn budget inspecting and debugging production modules and still did not create tests or operating documents.
+- DECISION: one final fresh delivery finisher may complete one consolidated test module and four required documents after running the current CLI. Further artifact expansion is prohibited.
+
+### Core lane checkpoint
+
+- VERIFIED BY CLAUDE: Ruff completed with `All checks passed!`.
+- VERIFIED BY CLAUDE: pytest completed with 34 passed in 0.57 seconds.
+- DEFECT FIXED: SQLite returned offset-naive datetimes despite timezone-aware schema declarations; the core added a UTC-normalizing SQLAlchemy type so scan freshness arithmetic remains timezone-aware.
+- DEFECT FIXED: the high-intent assignment test initially left the highest-priority eligible prospect unassigned; the corrected rerun passed.
+- RESULT: core lane checkpoint commit is `3a002c8` on `claude/core`.
+- BLOCKER: the core worker did not reach the requested CLI smoke flow before its cap. Database init/migration, fixture import, score/queue/CRM/analytics CLI commands, and `worker --once` remain required in integration.
+- UNVERIFIED: live PostgreSQL operation.
+
+### Sources lane checkpoint
+
+- VERIFIED BY CLAUDE: compileall passed with exit 0.
+- VERIFIED BY CLAUDE: Ruff completed with `All checks passed!`.
+- VERIFIED BY CLAUDE: 63 offline unittest tests passed with zero failures and errors.
+- DEFECT FIXED: `footprint.analyzer` now imports `Blocker` from its defining contracts module rather than relying on a lint-fragile implicit re-export.
+- DECISION: retain string-valued Enum compatibility for the cross-lane JSON contract and document a narrow `UP042` ignore.
+- OVERCLAIM FIXED: unsupported Whatnot, eBay, and Instagram platform-access details were downgraded to UNVERIFIED; local fixture/manual-only implementation facts remain verified.
+- RESULT: sources lane checkpoint commit is `5c3fdad` on `claude/sources`.
+- UNVERIFIED: production API endpoints, permissions, eligibility, credentials, and rate limits for all five platforms; no network client is enabled.
+
+### Delivery lane checkpoint
+
+- VERIFIED BY CLAUDE: 61 offline unittest tests passed after correcting one structural-test false positive.
+- VERIFIED BY CLAUDE: the valid fixture passed CLI validate, build, and verify; it generated 14 static files and verified 13 payload files against the manifest.
+- VERIFIED BY CLAUDE: all nine invalid fixtures returned exit 1, failed closed, and wrote no output.
+- VERIFIED BY CLAUDE: two independent valid builds were byte-identical and produced the same configuration hash.
+- VERIFIED: generated `dist/` output is ignored and was not committed.
+- RESULT: wrote module README, delivery boundaries, deployment handoff, and maintenance checklists directly under the operator's documentation scope.
+- RESULT: delivery lane checkpoint commit is `05a5e68` on `claude/delivery`.
+- VERIFIED BOUNDARY: the module is a static owned catalog plus deterministic approved-answer FAQ widget with human handoff. It has no checkout, payments, inventory sync, accounts, order mutation, network, or LLM dependency.
+- UNVERIFIED: production hosting, browser/device rendering, live email endpoint, legal/accessibility conformance, real client content, indexing, traffic, conversion, or revenue impact.
