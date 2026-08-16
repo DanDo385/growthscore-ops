@@ -1,0 +1,78 @@
+{
+  "schema_version": "1.0",
+  "content_version": "0.1.0",
+  "status": "approved",
+  "report": {
+    "title": "{display_name} Growth Score: {growth_score}/100",
+    "scan_date_label": "Scanned",
+    "score_version_label": "Score version",
+    "coverage_label": "Evidence coverage",
+    "introduction": "This score summarizes the digital-readiness signals that were verified in the scan. It does not predict revenue, traffic, conversion lift, or future growth.",
+    "scope": "The scan checks for an owned website, basic on-page SEO, email capture, a Google Business Profile when local presence is relevant, and customer-service responsiveness where a valid signal is observable. Momentum helps decide which shops to scan first. It does not change the score.",
+    "observed_heading": "What we observed",
+    "gaps_heading": "Top verified gaps",
+    "unknowns_heading": "Unknowns and limitations",
+    "unknown_definition": "Unknown means the evidence was unavailable, inaccessible, stale, or outside the authorized scan. It does not mean the capability is absent.",
+    "evidence_heading": "Evidence appendix",
+    "closing": "This report identifies observable gaps and the evidence behind them. A scoped implementation review requires the existing platform, access, analytics, and operating constraints. Any impact estimate requires that private baseline.",
+    "footer": "This report reflects a point-in-time scan of authorized public, manual, or fixture-backed evidence. It measures observable digital readiness only. It does not forecast revenue, traffic, conversion, ranking, or investment payback."
+  },
+  "gaps": {
+    "NO_OWNED_WEBSITE": {
+      "why_it_matters": "An owned website gives the brand a destination it controls for its catalog, analytics, customer education, and voluntary email signup. Marketplace and social profiles remain useful acquisition channels.",
+      "what_a_fix_could_affect": "Channel resilience, catalog depth, measurement, and owned-audience capture.",
+      "limit": "This scan does not show how many buyers would use an owned site or how much revenue it would produce.",
+      "next_step": "Evaluate a seller-controlled catalog site that fits the current marketplace, checkout, catalog, and operating constraints."
+    },
+    "SEO_TITLE_GAP": {
+      "why_it_matters": "The title element gives search engines and browsers a concise label for the page. A page-specific title can make the page's subject clearer.",
+      "what_a_fix_could_affect": "Crawl interpretation, search-result labeling, and browser usability.",
+      "limit": "A title change does not guarantee indexing, rankings, clicks, or sales.",
+      "next_step": "Add a unique, page-specific title to each verified affected page."
+    },
+    "SEO_META_DESCRIPTION_GAP": {
+      "why_it_matters": "A page-specific meta description can give search engines and shared links a clearer summary. Search engines may choose different text.",
+      "what_a_fix_could_affect": "Result and link-preview clarity.",
+      "limit": "A meta description is not a ranking or traffic guarantee.",
+      "next_step": "Add a unique summary to each verified affected page and review the rendered search and link-preview text where available."
+    },
+    "SEO_PRODUCT_COPY_GAP": {
+      "why_it_matters": "Descriptive product copy helps shoppers and machines identify the item, material, use, style, or category. It can also reduce avoidable pre-purchase questions.",
+      "what_a_fix_could_affect": "Product understanding, query relevance, and support workload.",
+      "limit": "The public scan does not establish keyword demand or conversion impact.",
+      "next_step": "Add verified product details such as type, material, dimensions, use, care, fit, origin, or warranty where they apply."
+    },
+    "SEO_PRODUCT_STRUCTURED_DATA_GAP": {
+      "why_it_matters": "Valid Product structured data gives eligible systems a machine-readable description of product fields such as name, price, currency, and availability.",
+      "what_a_fix_could_affect": "Machine interpretation and eligibility for supported rich-result features.",
+      "limit": "Valid markup does not guarantee a rich result, ranking, click, or sale.",
+      "next_step": "Add and validate Product structured data using only fields supported by the product source."
+    },
+    "NO_EMAIL_CAPTURE": {
+      "why_it_matters": "A clear voluntary signup creates a permitted path for visitors to join an audience the brand can contact directly. Consent language and suppression controls remain required.",
+      "what_a_fix_could_affect": "List growth, repeat communication, and lifecycle marketing coverage.",
+      "limit": "The scan cannot estimate signup rate, list quality, deliverability, or email revenue.",
+      "next_step": "Add a visible signup only after the consent copy, privacy notice, sender identity, suppression process, and destination list are configured."
+    },
+    "GBP_MISSING_WHEN_RELEVANT": {
+      "why_it_matters": "A Google Business Profile can surface verified business information for local-intent searches when a shop offers pickup, appointments, fairs, a studio, a store, or a service area.",
+      "what_a_fix_could_affect": "Local discovery, directions, hours, and contact clarity.",
+      "limit": "GBP is irrelevant for some online-only sellers. A listing does not guarantee local rankings or visits.",
+      "next_step": "If the business is eligible and the client is authorized, claim or create the profile and verify the public business information."
+    },
+    "SLOW_RESPONSE_OBSERVED": {
+      "why_it_matters": "Long response delays can leave product, shipping, or policy questions unresolved during a purchase decision or support issue.",
+      "what_a_fix_could_affect": "Answer consistency, handoff time, and service workload.",
+      "limit": "One response observation does not establish the seller's normal service level or quantify conversion impact.",
+      "next_step": "Review the documented response path, approved answers, escalation rules, ownership, and service-hour expectations."
+    }
+  },
+  "publication_rules": {
+    "maximum_gap_blocks": 4,
+    "minimum_gap_blocks": 0,
+    "minimum_evidence_coverage": 0.7,
+    "require_verified_owned_website_status": true,
+    "require_evidence_reference_per_gap": true,
+    "unknown_is_not_absent": true
+  }
+}

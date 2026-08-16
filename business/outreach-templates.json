@@ -1,0 +1,86 @@
+{
+  "schema_version": "1.0",
+  "content_version": "0.1.0",
+  "status": "approved",
+  "global_rules": {
+    "maximum_words": 59,
+    "initial_message_service_list_allowed": false,
+    "require_publication_eligible_score": true,
+    "require_current_verified_evidence": true,
+    "require_exactly_one_gap": true,
+    "send_enabled": false
+  },
+  "initial_templates": [
+    {
+      "id": "volume_owned_website",
+      "lane": "volume",
+      "gap_codes": ["NO_OWNED_WEBSITE"],
+      "required_variables": ["shop_name", "platform", "score"],
+      "copy": "Ran {shop_name} through our Growth Score using the verified links on {platform}. You scored {score}/100. Biggest gap: those links do not lead to an owned website. Want the one-page breakdown?"
+    },
+    {
+      "id": "volume_email_capture",
+      "lane": "volume",
+      "gap_codes": ["NO_EMAIL_CAPTURE"],
+      "required_variables": ["shop_name", "score"],
+      "copy": "Ran {shop_name} through our Growth Score. You scored {score}/100. Biggest gap: the pages scanned had no email signup, so visitors had no visible way to join an owned list. Want the one-page breakdown?"
+    },
+    {
+      "id": "volume_title_or_meta",
+      "lane": "volume",
+      "gap_codes": ["SEO_TITLE_GAP", "SEO_META_DESCRIPTION_GAP"],
+      "required_variables": ["shop_name", "score", "sample_page", "missing_title_or_meta"],
+      "copy": "Ran {shop_name} through our Growth Score. You scored {score}/100. Biggest gap: {sample_page} had {missing_title_or_meta}. That leaves the page without a clear search or link-preview summary. Want the breakdown?"
+    },
+    {
+      "id": "volume_product_copy",
+      "lane": "volume",
+      "gap_codes": ["SEO_PRODUCT_COPY_GAP"],
+      "required_variables": ["shop_name", "score", "product_name", "missing_product_detail"],
+      "copy": "Ran {shop_name} through our Growth Score. You scored {score}/100. Biggest gap: the sampled {product_name} page does not identify {missing_product_detail} in its visible copy. Want the one-page breakdown?"
+    },
+    {
+      "id": "volume_gbp",
+      "lane": "volume",
+      "gap_codes": ["GBP_MISSING_WHEN_RELEVANT"],
+      "required_variables": ["shop_name", "score", "verified_local_signal"],
+      "copy": "Ran {shop_name} through our Growth Score. You scored {score}/100. Your site mentions {verified_local_signal}, but the authorized check found no matching Google Business Profile. Want the one-page breakdown?"
+    },
+    {
+      "id": "volume_response",
+      "lane": "volume",
+      "gap_codes": ["SLOW_RESPONSE_OBSERVED"],
+      "required_variables": ["shop_name", "score", "observed_response_time", "target_band"],
+      "copy": "Ran {shop_name} through our Growth Score. You scored {score}/100. Biggest gap: the verified response-time signal was {observed_response_time}, outside the scan's {target_band} band. Want the one-page breakdown?"
+    },
+    {
+      "id": "high_intent_observation",
+      "lane": "high_intent",
+      "gap_codes": ["ANY_VERIFIED_TOP_GAP"],
+      "required_variables": ["specific_product_or_brand_observation", "shop_name", "score", "one_verified_gap"],
+      "copy": "{specific_product_or_brand_observation} stood out when I reviewed {shop_name}. I also ran the shop through our Growth Score: {score}/100. The clearest gap is {one_verified_gap}. I made a one-page breakdown with the evidence. Want it?"
+    },
+    {
+      "id": "high_intent_purchased",
+      "lane": "high_intent",
+      "gap_codes": ["ANY_VERIFIED_TOP_GAP"],
+      "required_variables": ["item_name", "truthful_product_note", "shop_name", "score", "one_verified_gap"],
+      "requires_verified_purchase": true,
+      "copy": "I bought {item_name} and {truthful_product_note}. I also ran {shop_name} through our Growth Score: {score}/100. The clearest gap is {one_verified_gap}. I made a one-page breakdown with the evidence. Want it?"
+    }
+  ],
+  "followups": [
+    {
+      "id": "followup_day_3",
+      "day_offset": 3,
+      "required_variables": ["score", "shop_name", "one_verified_gap"],
+      "copy": "Following up on the {score}/100 Growth Score for {shop_name}. The report shows the evidence behind {one_verified_gap} and the limits of the scan. Should I send it?"
+    },
+    {
+      "id": "followup_day_8",
+      "day_offset": 8,
+      "required_variables": ["shop_name"],
+      "copy": "Last note on the {shop_name} Growth Score. I can send the one-page evidence and top gaps if it would be useful. If not, I will close this out."
+    }
+  ]
+}

@@ -15,7 +15,9 @@ Main contains the product contract and human business documents. Preserve them a
 
 - `docs/SYSTEM_SPEC.md`
 - `business/report-language.md`
+- `business/report-language-approved.json`
 - `business/outreach.md`
+- `business/outreach-templates.json`
 - `business/delivery-architecture.md`
 - `business/review-loop.md`
 - `AGENTS.md`
@@ -67,9 +69,9 @@ Extend the language schema and renderer so every gap block includes:
 - `what a fix could affect` bounded categories;
 - explicit `limit` statement.
 
-Use the exact bounded substance in `business/report-language.md`. No dollar impact, forecasts, guarantees, unsupported competitor claims, or causal business-outcome claims.
+Use `business/report-language-approved.json` as the substantive customer-facing source of truth and use the Markdown for review context. Do not generate replacement impact language. No dollar impact, forecasts, guarantees, unsupported competitor claims, or causal business-outcome claims.
 
-Promote the reconciled report language JSON from draft only if its keys and rendered output now match the human-approved Markdown. Keep service-module hours and economics explicitly draft/UNVERIFIED.
+Replace or retire the lane's draft report-language JSON so only one approved runtime language source remains. Keep service-module hours and economics explicitly draft/UNVERIFIED.
 
 Report publication must refuse when:
 
@@ -83,7 +85,7 @@ Report publication must refuse when:
 
 ### Score-led outreach
 
-Integrate or verify queue prefill from `business/outreach.md`:
+Integrate queue prefill from `business/outreach-templates.json`; use the Markdown for review context and do not generate replacement copy:
 
 - six volume initial templates remain under 60 words;
 - each initial message uses score plus one verified gap and lists no services;

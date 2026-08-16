@@ -180,3 +180,22 @@ Status labels:
 - DECISION: the final offline smoke flow must move one fixture prospect through source ingestion, evidence-backed score publication, queueing, outreach prefill, report rendering, CRM follow-ups, analytics, and delivery-module build.
 - DECISION: integration must add each report gap's bounded impact categories and explicit limitation from the human-approved Markdown.
 - DECISION: independent verification must inspect code, run all tests, exercise refusal paths, scan for secrets, and leave production platform/API access, live PostgreSQL, browser rendering, hosting, and real-prospect accuracy UNVERIFIED unless actually tested.
+
+## 2026-08-16 17:58 EDT
+
+### Sources and delivery review
+
+- RESULT: fresh sources finisher created `tests/test_offline_suite.py`, TikTok and other adapter fixtures, `README.md`, `.gitignore`, and `docs/PLATFORM_ACCESS_MATRIX.md` before reaching its 22-turn cap.
+- BLOCKER: the fresh sources finisher still did not execute or report the suite.
+- OVERCLAIM: the access matrix labels several Whatnot, eBay, and Instagram program details VERIFIED without a retained official evidence excerpt or citation ledger. The operator research in this repository only retained official-source evidence for Etsy and TikTok.
+- DECISION: downgrade unsupported platform access claims to UNVERIFIED unless retained official evidence can be identified. Locally verified fixture/manual-only implementation boundaries may remain VERIFIED.
+- RESULT: delivery lane created 11 production modules and nine valid/invalid configuration fixtures before reaching its 30-turn cap.
+- BLOCKER: delivery has no executable tests or module-specific README/boundary/handoff/maintenance documents yet and produced no build/verify evidence.
+- DECISION: use fresh test-first finishers for both lanes. Sources is command/fix/document-correction only. Delivery may add one consolidated test module and the four required operating documents, then must execute validate/build/verify.
+
+### Approved structured content
+
+- RESULT: converted the human-authored report language into `business/report-language-approved.json` with separate verified fact, mechanism, bounded impact, limit, and next-step fields for all eight canonical gaps.
+- DECISION: this approved JSON is the customer-facing source of truth for integration. Claude may adapt loading mechanics but may not replace its substantive wording with generated impact claims.
+- RESULT: converted all six volume templates, two high-intent templates, and day 3/day 8 follow-ups into `business/outreach-templates.json` with required variables and evidence gates.
+- DECISION: `send_enabled` remains false. The system may generate a review queue only.
