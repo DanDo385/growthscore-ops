@@ -18,7 +18,7 @@ postgres = [
 
 [dependency-groups]
 dev = [
-    "pytest>=8.0,<9.0",
+    "pytest>=9.0.3,<10.0",
     "ruff>=0.6,<1.0",
 ]
 
